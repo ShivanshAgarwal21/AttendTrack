@@ -1,0 +1,6 @@
+{
+  "name": "AttendTrack",
+  "description": "AttendTrack - Comprehensive School Attendance Management System with 600 student directory, daily attendance tracking, attendance history, automated reports, statistics charts, admin authentication, PDF/Excel export, and print capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
